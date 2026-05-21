@@ -6,8 +6,6 @@ This is a highly immersive and interactive web portfolio built with **Astro** an
 
 > 💼 Developed by **NOVA SOFT**
 
-![Project Demo](/public/assets/demo.gif) *(Nota: Agrega un GIF o captura de tu portafolio aquí)*
-
 ---
 
 ## ✨ Features
